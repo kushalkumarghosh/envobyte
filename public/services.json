@@ -1,0 +1,17 @@
+[
+  {
+    "image": "/assets/wordpress.png",
+    "title": "WordPress Website",
+    "description": "Design & Development"
+  },
+  {
+    "image": "/assets/content.png",
+    "title": "Content Writing",
+    "description": "For entire project"
+  },
+  {
+    "image": "/assets/seo.png",
+    "title": "Monthly SEO",
+    "description": "Rank #1 on Google"
+  }
+]
